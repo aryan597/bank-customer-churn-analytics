@@ -1,0 +1,47 @@
+Descriptive Statistics:
+               Age  LoginFrequency   TotalSpent  AvgTransactionValue  TransactionCount  InteractionCount  UnresolvedIssues  DaysSinceLastLogin  ChurnStatus
+count  1000.000000     1000.000000  1000.000000          1000.000000       1000.000000       1000.000000       1000.000000         1000.000000  1000.000000
+mean     43.267000       25.912000  1267.074950           248.806511          5.054000          1.002000          0.479000          441.105000     0.204000
+std      15.242311       14.055953   738.590013            79.372766          2.603433          0.816494          0.621245          104.897299     0.403171
+min      18.000000        1.000000     9.800000             9.800000          1.000000          0.000000          0.000000          263.000000     0.000000
+25%      30.000000       13.750000   626.685000           203.734167          3.000000          0.000000          0.000000          353.750000     0.000000
+50%      43.000000       27.000000  1232.880000           250.121458          5.000000          1.000000          0.000000          436.500000     0.000000
+75%      56.000000       38.000000  1791.902500           295.023854          7.000000          2.000000          1.000000          530.000000     0.000000
+max      69.000000       49.000000  3386.040000           496.990000          9.000000          2.000000          2.000000          627.000000     1.000000
+
+Key Insights:
+Overall churn rate: 20.40%
+
+Top 5 features most correlated with ChurnStatus:
+LoginFrequency                      0.081615
+MostFrequentCategory_Furniture      0.064012
+MostFrequentInteraction_Feedback    0.058879
+ServiceUsage_Mobile App             0.048295
+AvgTransactionValue                 0.044811
+Name: ChurnStatus, dtype: float64
+
+Average values for churned vs non-churned customers:
+Age:
+  Churned: 44.15
+  Non-churned: 43.04
+LoginFrequency:
+  Churned: 23.65
+  Non-churned: 26.49
+TotalSpent:
+  Churned: 1269.01
+  Non-churned: 1266.58
+AvgTransactionValue:
+  Churned: 255.83
+  Non-churned: 247.01
+TransactionCount:
+  Churned: 5.01
+  Non-churned: 5.07
+InteractionCount:
+  Churned: 1.01
+  Non-churned: 1.00
+UnresolvedIssues:
+  Churned: 0.49
+  Non-churned: 0.48
+DaysSinceLastLogin:
+  Churned: 442.98
+  Non-churned: 440.62
