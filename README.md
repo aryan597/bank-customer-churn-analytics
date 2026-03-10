@@ -66,11 +66,11 @@ The target variable is `ChurnStatus` (0 = retained, 1 = churned).
 ### Visual Evidence in This Repository
 
 - **Correlation heatmap** of all engineered features vs `ChurnStatus`  
-  - `![Correlation heatmap](reports/correlation_heatmap.png)`  
+  `![Correlation heatmap](reports/correlation_heatmap.png)`  
 - **Model confusion matrix** for the Random Forest classifier  
-  - `![Confusion matrix](reports/confusion_matrix.png)`  
+  `![Confusion matrix](reports/confusion_matrix.png)`  
 - **Top feature importances** driving churn risk  
-  - `![Feature importance](reports/feature_importance.png)`  
+  `![Feature importance](reports/feature_importance.png)`  
 
 These plots are committed so reviewers can quickly see performance and interpretability without running any code.
 
